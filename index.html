@@ -4,48 +4,48 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Oshi · 个人主页</title>
+<meta name="description" content="Oshi 的个人主页：AI 学习、个人项目与工具记录。">
 <style>
   * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    min-height: 100vh;
-    display: flex; align-items: center; justify-content: center;
+  body { min-height: 100vh; display: flex; align-items: center; justify-content: center;
     font-family: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
     background: linear-gradient(135deg, #0f172a 0%, #1e293b 55%, #334155 100%);
-    color: #f1f5f9; padding: 24px;
-  }
-  .card {
-    max-width: 560px; width: 100%; text-align: center;
-    background: rgba(255,255,255,.06);
-    border: 1px solid rgba(255,255,255,.14);
-    border-radius: 24px; padding: 56px 40px;
+    color: #f1f5f9; padding: 24px; }
+  .card { max-width: 620px; width: 100%; background: rgba(255,255,255,.06);
+    border: 1px solid rgba(255,255,255,.14); border-radius: 24px; padding: 48px 40px;
     backdrop-filter: blur(18px); -webkit-backdrop-filter: blur(18px);
-    box-shadow: 0 24px 60px rgba(0,0,0,.35);
-  }
-  .avatar {
-    width: 84px; height: 84px; margin: 0 auto 24px;
-    border-radius: 50%;
+    box-shadow: 0 24px 60px rgba(0,0,0,.35); }
+  .avatar { width: 84px; height: 84px; margin: 0 auto 20px; border-radius: 50%;
     background: linear-gradient(135deg, #38bdf8, #818cf8);
     display: flex; align-items: center; justify-content: center;
-    font-size: 36px; font-weight: 700; color: #fff;
-  }
-  h1 { font-size: 34px; letter-spacing: .04em; margin-bottom: 12px; }
-  p { color: #cbd5e1; line-height: 1.8; font-size: 16px; }
-  .status {
-    display: inline-block; margin-top: 28px; padding: 8px 18px;
-    border-radius: 999px; font-size: 14px; color: #7dd3fc;
-    border: 1px solid rgba(125,211,252,.4);
-    background: rgba(56,189,248,.1);
-  }
-  footer { margin-top: 36px; font-size: 13px; color: #94a3b8; }
+    font-size: 36px; font-weight: 700; color: #fff; }
+  h1 { font-size: 34px; letter-spacing: .04em; text-align: center; margin-bottom: 10px; }
+  .intro { color: #cbd5e1; line-height: 1.8; font-size: 16px; text-align: center; }
+  h2 { font-size: 17px; margin: 32px 0 12px; color: #7dd3fc; }
+  ul { color: #cbd5e1; line-height: 1.9; font-size: 15px; padding-left: 20px; }
+  a { color: #7dd3fc; }
+  footer { margin-top: 36px; font-size: 13px; color: #94a3b8; text-align: center; }
 </style>
 </head>
 <body>
   <main class="card">
     <div class="avatar">O</div>
     <h1>Oshi</h1>
-    <p>你好，这里是我的个人主页。<br>站点正在建设中，敬请期待。</p>
-    <span class="status">● 在线运行中</span>
-    <footer>Powered by GitHub Pages</footer>
+    <p class="intro">你好，这里是我的个人主页。<br>我在这里记录自己学习 AI、动手做小工具的过程。</p>
+
+    <h2>正在做的事</h2>
+    <ul>
+      <li>系统学习 AI 与 Python，从拆解自己已经搭好的东西开始打地基</li>
+      <li>给自己做日常用的小工具：每日新闻汇总、行情查看、个人看板</li>
+      <li>把碎片化的信息整理成能长期用的工作流</li>
+    </ul>
+
+    <h2>找到我</h2>
+    <ul>
+      <li>GitHub：<a href="https://github.com/oshi-code01">github.com/oshi-code01</a></li>
+    </ul>
+
+    <footer>Powered by GitHub Pages · 持续更新中</footer>
   </main>
 </body>
 </html>
